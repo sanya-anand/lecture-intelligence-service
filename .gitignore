@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/uploads/
+data/test_audio/
+results/
+*.wav
+*.flac
+*.tar.gz
+.pytest_cache/
+*.egg-info/
+.venv/
+data/uploads/
+data/samples/
+*.mp3
